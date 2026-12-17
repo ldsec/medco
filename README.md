@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/ldsec/medco)](https://goreportcard.com/report/github.com/ldsec/medco) 
 [![Coverage Status](https://coveralls.io/repos/github/ldsec/medco/badge.svg?branch=dev)](https://coveralls.io/github/ldsec/medco?branch=dev)
 
